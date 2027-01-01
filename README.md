@@ -6,7 +6,8 @@
 <h1 align="center">Hi, I'm Sobrat 👋</h1>
 <p align="center">Building practical tools for careers, research, and everyday workflows.</p>
 <p align="center">
-  <a href="#about">About</a> ·
+  <a href="https://sobrat-dayal-portfolio.vercel.app">Live portfolio ↗</a> ·
+  <a href="#about-me">About</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#featured-projects">Projects</a> ·
   <a href="#github-activity">Activity</a> ·
@@ -212,7 +213,7 @@ I'm a **Software Engineer and AI/ML Developer** specializing in **Artificial Int
 A thoughtful resume, application, and interview workspace built with React and TypeScript.
 
 **React · TypeScript**  
-[Explore the repository →](https://github.com/Sobrat-Dayal/athena-career-studio)
+[Open app ↗](https://athena-career-studio.vercel.app) · [Source code](https://github.com/Sobrat-dayal/athena-career-studio)
 
 ---
 
@@ -221,16 +222,29 @@ A thoughtful resume, application, and interview workspace built with React and T
 A research notebook with Gemini summaries, cited chat, paper imports, and presentation exports.
 
 **TypeScript**  
-[Explore the repository →](https://github.com/Sobrat-Dayal/research-notebook-v2)
+[Open app ↗](https://research-notebook-v2.vercel.app) · [Source code](https://github.com/Sobrat-dayal/research-notebook-v2)
 
 ---
 
 ### 03 · [Polyglot](https://github.com/Sobrat-Dayal/Polyglot)
 
-Explore another of my public TypeScript repositories.
+Translate code between languages and compare the source and output side by side in Monaco.
 
 **TypeScript**  
-[Explore the repository →](https://github.com/Sobrat-Dayal/Polyglot)
+[Open app ↗](https://sobrat-polyglot.vercel.app) · [Source code](https://github.com/Sobrat-dayal/Polyglot)
+
+### More projects
+
+| Project | What you can explore | Link |
+| --- | --- | --- |
+| [Polyglot 2.0](https://github.com/Sobrat-dayal/polyglot-2.0) | Browser workspaces and a Gemini translator | [Web preview ↗](https://sobrat-polyglot-2.vercel.app) |
+| [ATLAS](https://github.com/Sobrat-dayal/ATLAS-2) | Market research interface with live execution disabled | [Web preview ↗](https://sobrat-atlas.vercel.app) |
+| [AUTONOM](https://github.com/Sobrat-dayal/Auto-job) | Windows desktop tools for job applications | [Project page ↗](https://sobrat-autonom.vercel.app) |
+| [Banaras Lit Fest](https://github.com/Sobrat-dayal/BanarasLitFestApp) | Android companion for the literary festival | [Project page ↗](https://sobrat-banaras-lit-fest.vercel.app) |
+| [Daytona](https://github.com/Sobrat-dayal/daytona) | Fork of the development environment manager | [Fork overview ↗](https://sobrat-daytona.vercel.app) |
+| [Hyperswitch](https://github.com/Sobrat-dayal/hyperswitch) | Fork of the payment orchestration platform | [Fork overview ↗](https://sobrat-hyperswitch.vercel.app) |
+
+[Browse the full portfolio ↗](https://sobrat-dayal-portfolio.vercel.app) · [Portfolio source](deploy/vercel)
 
 ## GitHub activity
 
